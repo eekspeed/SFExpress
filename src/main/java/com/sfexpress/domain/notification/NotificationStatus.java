@@ -14,4 +14,8 @@ public enum NotificationStatus {
     NotificationStatus(String description) {
         this.description = description;
     }
+
+    public String getDescription() {
+        return description;
+    }
 }

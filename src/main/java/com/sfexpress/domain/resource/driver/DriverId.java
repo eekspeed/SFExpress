@@ -1,12 +1,12 @@
-package com.sfexpress.domain.transport;
+package com.sfexpress.domain.resource.driver;
 
 import java.io.Serializable;
 import java.util.Objects;
 
-public class VehicleId implements Serializable {
+public class DriverId implements Serializable {
     private final String value;
 
-    public VehicleId(String value) {
+    public DriverId(String value) {
         this.value = value;
     }
 
@@ -16,10 +16,12 @@ public class VehicleId implements Serializable {
     public boolean equals(Object o) {
         if (this == o) return true;
         if (o == null || getClass() != o.getClass()) return false;
-        VehicleId vehicleId = (VehicleId) o;
-        return Objects.equals(value, vehicleId.value);
+        DriverId driverId = (DriverId) o;
+        return Objects.equals(value, driverId.value);
     }
 
     @Override
-    public int hashCode() { return Objects.hash(value); }
+    public int hashCode() {
+        return Objects.hash(value);
+    }
 }

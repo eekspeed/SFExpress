@@ -281,6 +281,18 @@ public class Waybill {
         return route;
     }
 
+    public String getCurrentLocation() {
+        return currentLocation;
+    }
+
+    public String getCourierId() {
+        return courierId;
+    }
+
+    public String getCourierName() {
+        return courierName;
+    }
+
     public LocalDateTime getCreateTime() {
         return createTime;
     }

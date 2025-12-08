@@ -1,6 +1,6 @@
 package com.sfexpress.domain.transport.event;
 
-import com.sfexpress.domain.transport.DriverId;
+import com.sfexpress.domain.resource.driver.DriverId;
 import com.sfexpress.domain.transport.TransportTaskId;
 import com.sfexpress.shared.DomainEvent;
 

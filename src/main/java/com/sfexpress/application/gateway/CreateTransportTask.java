@@ -1,5 +1,7 @@
 package com.sfexpress.application.gateway;
 
+import com.sfexpress.domain.resource.driver.DriverId;
+import com.sfexpress.domain.resource.vehicle.VehicleId;
 import com.sfexpress.domain.transport.*;
 import com.sfexpress.domain.waybill.WaybillId;
 

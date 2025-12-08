@@ -4,6 +4,8 @@ import com.sfexpress.domain.transport.event.TransportTaskArrivedEvent;
 import com.sfexpress.domain.transport.event.TransportTaskCancelledEvent;
 import com.sfexpress.domain.transport.event.TransportTaskDepartedEvent;
 import com.sfexpress.domain.transport.event.TransportTaskDestinationChangedEvent;
+import com.sfexpress.domain.resource.vehicle.VehicleId;
+import com.sfexpress.domain.resource.driver.DriverId;
 import com.sfexpress.domain.waybill.WaybillId;
 import com.sfexpress.shared.DomainEvent;
 
