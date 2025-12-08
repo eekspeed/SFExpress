@@ -1,6 +1,7 @@
 package com.sfexpress.domain.waybill;
 
 import com.sfexpress.domain.waybill.event.*;
+import com.sfexpress.domain.resource.courier.CourierId;
 import com.sfexpress.shared.DomainEvent;
 
 import java.time.LocalDateTime;
@@ -29,10 +30,9 @@ public class Waybill {
     // 状态与生命周期
     private WaybillStatus status;
     private final LocalDateTime createTime;
-    
     // 位置与派送信息 (用于查询与任务分配)
     private String currentLocation;
-    private String courierId;
+    private CourierId courierId;
     private String courierName;
     
     // 路线信息 (可变，可能因路况重新规划)
@@ -130,7 +130,7 @@ public class Waybill {
      * @param courierId   派送员ID
      * @param courierName 派送员姓名
      */
-    public void startDelivery(String station, String courierId, String courierName) {
+    public void startDelivery(String station, CourierId courierId, String courierName) {
         // 允许从 分拣、运输、揽收(同城直送)、异常(二次派送) 状态进入派送
         if (this.status == WaybillStatus.CREATED || this.status == WaybillStatus.SIGNED || this.status == WaybillStatus.RETURNED) {
              throw new IllegalStateException("当前状态无法开始派送");
@@ -285,7 +285,7 @@ public class Waybill {
         return currentLocation;
     }
 
-    public String getCourierId() {
+    public CourierId getCourierId() {
         return courierId;
     }
 
